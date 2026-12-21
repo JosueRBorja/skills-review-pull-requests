@@ -1,5 +1,9 @@
 # Review Pull Requests
 
+`github-skills` · `code-review` · `pull-requests`
+
+> Distingue los comentarios informativos de las solicitudes de cambio y de la aprobación final.
+
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
 Hey JosueRBorja!
